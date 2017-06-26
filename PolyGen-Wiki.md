@@ -1,0 +1,15 @@
+- The PolyGen object
+  - Methods
+    - <getContext()>
+    - <setContext()>
+    - <clear()>
+    - <reset()>
+  - Properties
+    - Canvas
+    - Context
+    - Color
+    - Thickness
+    - Size
+    - Coords
+      - X
+      - Y
