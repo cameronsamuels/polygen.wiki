@@ -11,6 +11,15 @@ PolyGen.canvas = document.querySelector('canvas'); //set the canvas element to t
 PolyGen.context = PolyGen.getContext(); //set the PolyGEN context to the 2d context of the canvas
 ```
 
+#### Using the context directly
+
+``` javascript
+PolyGen.getContext().save();
+PolyGen.getContext().rotate(1.5708);
+PolyGen.getContext().restore();
+...
+```
+
 ## Parameters
 
 #### context type _as string_
