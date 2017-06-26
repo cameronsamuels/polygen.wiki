@@ -1,4 +1,4 @@
-`PolyGen.getContext()` returns the context of `PolyGen.canvas`.
+`PolyGen.getContext()` is a method that returns the context of `PolyGen.canvas`.
 
 ## Usage
 
