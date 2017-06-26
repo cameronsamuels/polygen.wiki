@@ -10,3 +10,6 @@ PolyGen.reset(); //resets the PolyGen object
 
 # Parameters
 There are no parameters needed for this method.
+
+# Compatibility
+This method was released in [v2.0](v2.0).
