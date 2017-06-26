@@ -7,7 +7,7 @@ It is used for easily receiving the context object without having to call the eq
 Set `PolyGen.context` using `PolyGen.context()` when `PolyGen.canvas` is defined:
 
 ``` javascript
-PolyGen.context = PolyGen.getContext()
+PolyGen.context = PolyGen.getContext();
 ```
 
 ## Parameters
