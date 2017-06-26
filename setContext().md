@@ -1,4 +1,4 @@
-`PolyGen.setContext()` sets the context of `PolyGen.context`.
+`PolyGen.setContext()` is a method used for setting the value of `PolyGen.context` to the conext of `PolyGen.canvas`.
 
 ## Usage
 
