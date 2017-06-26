@@ -12,5 +12,5 @@ PolyGen.context = PolyGen.getContext()
 
 ## Parameters
 
-#### **context type** *as string*
+#### context type _as string_
 Determines whether the context is `'2d'` or `'3d'`. It will be `'2d'` when it is `undefined`.
