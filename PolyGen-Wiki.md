@@ -1,9 +1,9 @@
 - The PolyGen object
   - Methods
-    - <getContext()>
-    - <setContext()>
-    - <clear()>
-    - <reset()>
+    - [getContext()](getContext())
+    - [setContext()](setContext())
+    - [clear()](clear())
+    - [reset()](reset())
   - Properties
     - Canvas
     - Context
