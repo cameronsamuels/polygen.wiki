@@ -21,9 +21,7 @@ PolyGen.getContext().restore();
 
 ## Parameters
 
-#### context type _as string_
-
-Determines whether the context is 2d or 3d.
+#### context type _as string_ - Determines whether the context is 2d or 3d.
 
 `'2d'` **_Default_**: The context will be 2 dimensional.
 
