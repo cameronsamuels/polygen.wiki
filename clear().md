@@ -1,4 +1,4 @@
-`PolyGen.clear()` clears the `PolyGen.canvas` context to make it a blank canvas.
+`PolyGen.clear()` clears the `PolyGen.canvas` context and makes it a blank canvas.
 
 ## Usage
 
