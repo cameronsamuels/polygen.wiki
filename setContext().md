@@ -4,7 +4,11 @@
 
 This is used to easily set the context object without having to call the equivalent `PolyGen.context = PolyGen.canvas.getContext('2d')` method.
 
-You have to call `PolyGen.setContext()` to set it.
+#### Example
+
+``` javascript
+PolyGen.setContext(); //set PolyGen.context to the context of the canvas
+...
 
 # Parameters
 
