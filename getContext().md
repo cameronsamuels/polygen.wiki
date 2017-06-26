@@ -4,7 +4,7 @@
 
 It is used for easily receiving the context object without having to call the equivalent `PolyGen.canvas.getContext()`. 
 
-Set `PolyGen.context` using `PolyGen.context()` when `PolyGen.canvas` is defined:
+#### Set `PolyGen.context` using `PolyGen.context()` when `PolyGen.canvas` is defined:
 
 ``` javascript
 PolyGen.context = PolyGen.getContext();
