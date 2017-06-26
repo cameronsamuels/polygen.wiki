@@ -4,7 +4,7 @@
 
 This is used to easily clear the context without having to call the equivalent `PolyGen.context.clearRect(0, 0, PolyGen.canvas.width, PolyGen.canvas.height)` method.
 
-#### Example:
+#### Example
 ``` javascript
 PolyGen.clear(); //makes the canvas blank and white
 ```
