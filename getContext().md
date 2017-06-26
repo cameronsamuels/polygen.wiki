@@ -13,5 +13,6 @@ PolyGen.context = PolyGen.getContext();
 ## Parameters
 
 #### context type _as string_
+
 Determines whether the context is `'2d'` or `'3d'`.
-*Default:*: `'2d'`
+*Default*: `'2d'`
