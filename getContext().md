@@ -2,8 +2,14 @@
 
 ## Usage
 
-It is used for easily receiving the context object without having to call the equivalent `PolyGen.canvas.getContext('2d')`. It can be used for setting `PolyGen.context` by doing `PolyGen.context = PolyGen.getContext()` when `PolyGen.canvas` is defined.
+It is used for easily receiving the context object without having to call the equivalent `PolyGen.canvas.getContext('2d')`. 
+
+Set `PolyGen.context` using `PolyGen.context()` when `PolyGen.canvas` is defined:
+
+``` javascript
+PolyGen.context = PolyGen.getContext()
+```
 
 ## Parameters
 
-The only parameter is the type of context as a string. The two values it could be is `'2d'` or `'3d'`. It will be `'2d'` when it is undefined.
+**context type** *as string*: Determines whether the context is `'2d'` or `'3d'`. It will be `'2d'` when it is `undefined`.
