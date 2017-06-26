@@ -8,7 +8,7 @@ This is used to easily set the context object without having to call the equival
 
 ``` javascript
 PolyGen.setContext(); //sets the context to the 2d context of the canvas
-...
+```
 
 # Parameters
 
