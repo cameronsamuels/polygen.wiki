@@ -12,3 +12,6 @@ PolyGen.clear(); //makes the canvas blank and white
 # Parameters
 
 There are no parameters needed for this method.
+
+# Compatibility
+This method was released before [v2.0](v2.0).
