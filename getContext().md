@@ -6,7 +6,7 @@ This is used to easily receive the context object without having to call the equ
 #### Setting `PolyGen.context`
 
 ``` javascript
-PolyGen.canvas = document.querySelector('canvas'); //set the canvas element to the first canvas element on the page
+PolyGen.canvas = document.querySelector('canvas'); //set the canvas element
 PolyGen.context = PolyGen.getContext(); //set the PolyGEN context to the 2d context of the canvas
 ```
 
