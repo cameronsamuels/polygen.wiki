@@ -17,3 +17,6 @@ PolyGen.setContext(); //sets the context to the 2d context of the canvas
 `2d`: **_Default_** - The context will be 2 dimensional.
 
 `3d`: The context will be 3 dimensional.
+
+# Compatibility
+This method was released in [v2.0](v2.0).
