@@ -1,3 +1,5 @@
+# PolyGen Documentation
+
 - The PolyGen object
   - Methods
     - create()
