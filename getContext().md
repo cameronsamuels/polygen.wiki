@@ -1,8 +1,7 @@
 `PolyGen.getContext()` is a method that returns the context of `PolyGen.canvas`.
 
 ## Usage
-
-It is used for easily receiving the context object without having to call the equivalent `PolyGen.canvas.getContext()`. 
+This is used to easily receive the context object without having to call the equivalent `PolyGen.canvas.getContext()` method. 
 
 #### Setting `PolyGen.context`
 
