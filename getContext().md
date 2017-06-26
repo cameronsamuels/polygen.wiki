@@ -4,10 +4,11 @@
 
 It is used for easily receiving the context object without having to call the equivalent `PolyGen.canvas.getContext()`. 
 
-#### Set `PolyGen.context` using `PolyGen.context()` when `PolyGen.canvas` is defined:
+#### Setting `PolyGen.context`
 
 ``` javascript
-PolyGen.context = PolyGen.getContext();
+PolyGen.canvas = document.querySelector('canvas'); //set the canvas element to the first canvas element on the page
+PolyGen.context = PolyGen.getContext(); //set the PolyGEN context to the 2d context of the canvas
 ```
 
 ## Parameters
