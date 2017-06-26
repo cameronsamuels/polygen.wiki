@@ -2,7 +2,7 @@
 
 ## Usage
 
-It is used for easily setting the context object without having do the equivalent `PolyGen.context = PolyGen.canvas.getContext('2d')`. You have to call `PolyGen.setContext()` to set it.
+This is used to easily set the context object without having do the equivalent `PolyGen.context = PolyGen.canvas.getContext('2d')`. You have to call `PolyGen.setContext()` to set it.
 
 ## Parameters
 
