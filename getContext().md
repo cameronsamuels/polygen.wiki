@@ -27,5 +27,5 @@ PolyGen.getContext().restore();
 
 `3d`: The context will be 3 dimensional.
 
-# Info
+# Compatibility
 This method was released in [v2.0](v2.0).
