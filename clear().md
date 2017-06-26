@@ -4,6 +4,6 @@
 
 It is used for easily clearing the context without having to call the equivalent `PolyGen.context.clearRect(0, 0, PolyGen.canvas.width, PolyGen.canvas.height)`.
 
-## Parameters
+# Parameters
 
-There is not parameters to this method.
+There are no parameters needed for this method.
