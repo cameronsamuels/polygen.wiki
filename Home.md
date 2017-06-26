@@ -1,15 +1,18 @@
 - The PolyGen object
   - Methods
+    - create()
+    - draw()
+    - rotate()
     - [getContext()](getContext())
     - [setContext()](setContext())
     - [clear()](clear())
     - [reset()](reset())
   - Properties
-    - Canvas
-    - Context
-    - Color
-    - Thickness
-    - Size
-    - Coords
-      - X
-      - Y
+    - canvas
+    - context
+    - color
+    - thickness
+    - size
+    - coords
+      - x
+      - y
