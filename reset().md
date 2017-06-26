@@ -9,4 +9,4 @@ PolyGen.reset();
 ```
 
 # Parameters
-There is no parameters needed for this method.
+There are no parameters needed for this method.
