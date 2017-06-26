@@ -7,7 +7,7 @@ This is used to easily set the context object without having to call the equival
 #### Example
 
 ``` javascript
-PolyGen.setContext(); //set PolyGen.context to the context of the canvas
+PolyGen.setContext(); //sets the context to the 2d context of the canvas
 ...
 
 # Parameters
